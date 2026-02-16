@@ -14,7 +14,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  *
- * @author USUARIO
+ * @author Cristian David Campo Sanchez
  */
 public class CUsuarios {
         public void mostrarUsuarios(JTable tablaUsuarios){

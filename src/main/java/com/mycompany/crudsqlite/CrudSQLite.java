@@ -2,7 +2,7 @@ package com.mycompany.crudsqlite;
 import javax.swing.JFrame;
 /**
  *
- * @author USUARIO
+ * @author Cristian David Campo Sanchez
  */
 public class CrudSQLite {
 

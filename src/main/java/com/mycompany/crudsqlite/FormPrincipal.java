@@ -6,7 +6,7 @@ package com.mycompany.crudsqlite;
 
 /**
  *
- * @author USUARIO
+ * @author Cristian David Campo Sanchez
  */
 public class FormPrincipal extends javax.swing.JPanel {
 

@@ -10,7 +10,7 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author USUARIO
+ * @author Cristian David Campo Sanchez
  */
 public class CConexion {
     Connection conectar= null;
